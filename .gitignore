@@ -5,6 +5,18 @@ __pycache__/
 .env
 *.env
 temp.py
+jax_temp.py
+shaksepeare_jax.py
+tinyshakespeare.txt
+linux_kernel.txt
+rope_shaksepeare_jax.py
+gqa_rope_shaksepeare_jax.py
+compact_gqa_rope_shaksepeare_jax.py
+compact.py
+minigpt_bpe_kvcache_ckpt/
+minigpt_bpe_rope_ckpt/
+minillama_linux_ckpt/
+
 
 # C extensions
 *.so
