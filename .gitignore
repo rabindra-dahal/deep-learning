@@ -16,6 +16,9 @@ compact.py
 minigpt_bpe_kvcache_ckpt/
 minigpt_bpe_rope_ckpt/
 minillama_linux_ckpt/
+app/temp/
+app/temp/**
+
 
 
 # C extensions
