@@ -16,5 +16,8 @@ attention_weights = F.softmax(scores, dim=-1)
 # Step 3: Multiply attention weights with V
 output = torch.matmul(attention_weights, V)
 
-print("Output:", output.shape)
-print("Attention:", attention_weights.shape)
+print("Output Shape:", output.shape)
+print("Attention Shape:", attention_weights.shape)
+print("Output Data:\n", output)
+print("Attention Data:\n", output)
+print("Attention score:\n", output)
